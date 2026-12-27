@@ -5,7 +5,7 @@
 
 <!-- TYPING SVG -->
 <h1 align="center">
-  <a href="https://github.com/itsniloyroy">
+  <a href="https://github.com/dev-niloy">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Niloy+Roy;Passionate+Software+Engineer;Always+Learning+%E2%9C%A8;Code+%7C+Build+%7C+Ship" alt="Typing SVG" />
   </a>
 </h1>
@@ -14,9 +14,9 @@
 
 <!-- PROFILE VIEWS -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=itsniloyroy&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <a href="https://github.com/itsniloyroy?tab=followers">
-    <img src="https://img.shields.io/github/followers/itsniloyroy?label=Followers&style=social" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=dev-niloy&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://github.com/dev-niloy?tab=followers">
+    <img src="https://img.shields.io/github/followers/dev-niloy?label=Followers&style=social" alt="followers" />
   </a>
 </p>
 
@@ -37,7 +37,7 @@
 
   </td>
     <td width="40%" align="center" valign="middle">
-      <img alt="Coding" width="100%" style="border-radius:20px;" src="https://raw.githubusercontent.com/itsniloyroy/itsniloyroy/main/assets/coding-rounded.svg" />
+      <img alt="Coding" width="100%" style="border-radius:20px;" src="https://raw.githubusercontent.com/dev-niloy/dev-niloy/main/assets/coding-rounded.svg" />
       <br/><br/>
       <a href="https://www.facebook.com/itsniloyroy"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>&nbsp;
       <a href="https://www.linkedin.com/in/itsniloyroy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
@@ -45,7 +45,7 @@
       <a href="https://substack.com/@itsniloyroy"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" /></a>
       <br/><br/>
       <a href="mailto:niloyroy.digi.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
-      <a href="https://github.com/itsniloyroy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://github.com/dev-niloy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
   </tr>
 </table>
@@ -105,26 +105,26 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/itsniloyroy">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=itsniloyroy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&card_width=500" />
+      <a href="https://github.com/dev-niloy">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=dev-niloy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&card_width=500" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/itsniloyroy">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsniloyroy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=500" />
+      <a href="https://github.com/dev-niloy">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-niloy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=500" />
       </a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-streak-stats.herokuapp.com?user=itsniloyroy&theme=tokyonight&hide_border=true" alt="streak" />
+  <img width="98%" src="https://github-readme-streak-stats.herokuapp.com?user=dev-niloy&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
 ## 🌌 𝟑𝐃 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐆𝐫𝐚𝐩𝐡
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/itsniloyroy/itsniloyroy/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3d contrib graph" />
+  <img src="https://raw.githubusercontent.com/dev-niloy/dev-niloy/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3d contrib graph" />
 </p>
 
 ## ✍️ 𝐑𝐚𝐧𝐝𝐨𝐦 𝐃𝐞𝐯 𝐐𝐮𝐨𝐭𝐞
@@ -134,5 +134,5 @@
 </p>
 
 <p align="center">
-  <i>⭐️ From <a href="https://github.com/itsniloyroy">itsniloyroy</a> — thanks for visiting!</i>
+  <i>⭐️ From <a href="https://github.com/dev-niloy">dev-niloy</a> — thanks for visiting!</i>
 </p>
