@@ -1,56 +1,39 @@
-<!-- HEADER GIF -->
+<h1 align="center">Niloy Roy</h1>
+
+<h3 align="center">Senior Full-Stack Developer | Web and mobile products</h3>
+
 <p align="center">
-  <img src="https://developers.giphy.com/branch/master/static/api-512d36c09662682717108a38bbb5c57d.gif" alt="header" />
+  I architect and ship production-grade web and mobile products with React, Next.js, Node.js and Expo, from database to interface.
 </p>
 
-<!-- TYPING SVG -->
-<h1 align="center">
-  <a href="https://github.com/dev-niloy">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Niloy+Roy;Passionate+Software+Engineer;Always+Learning+%E2%9C%A8;Code+%7C+Build+%7C+Ship" alt="Typing SVG" />
-  </a>
-</h1>
-
-<h3 align="center">⚡ 𝓐 𝓹𝓪𝓼𝓼𝓲𝓸𝓷𝓪𝓽𝓮 𝓢𝓸𝓯𝓽𝔀𝓪𝓻𝓮 𝓔𝓷𝓰𝓲𝓷𝓮𝓮𝓻 — I spend most of my time coding and love building new applications.</h3>
-
-<!-- PROFILE VIEWS -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dev-niloy&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <a href="https://github.com/dev-niloy?tab=followers">
-    <img src="https://img.shields.io/github/followers/dev-niloy?label=Followers&style=social" alt="followers" />
-  </a>
+  <a href="https://www.niloyroy.me"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/itsniloyroy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/itsniloyroy"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>&nbsp;
+  <a href="https://substack.com/@itsniloyroy"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>&nbsp;
+  <a href="https://www.facebook.com/itsniloyroy"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>&nbsp;
+  <a href="mailto:niloyroy.digi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<!-- ABOUT ME + GIF — FULL WIDTH 2-COL -->
+## What I do
 
-## 🌟 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞
+- **Web apps:** the whole product, from database and API to the interface, with React, Next.js and Node.js
+- **Mobile apps:** Android and iOS with React Native and Expo
+- **Real-time features:** live chat, voice and video calls with Socket.IO and WebRTC
+- **Next.js upgrades:** version upgrades and security patches ([details](https://www.niloyroy.me/services/nextjs-upgrade))
 
-<table width="100%">
-  <tr>
-    <td width="60%" valign="middle">
+## Selected work
 
-- :hearts:&nbsp; I enjoy programming and love to learn new things
-- 🌱&nbsp; Currently learning **FastApi**
-- 🌿&nbsp; Love reading books and tending my little garden
-- 💬&nbsp; Ask me about **JavaScript, React, Node.js, Python**
-- 📧&nbsp; Reach me: **niloyroy.digi.dev@gmail.com**
-- ⚡&nbsp; Fun fact: I debug better with chai ☕
+| Product | What it is | My part |
+| --- | --- | --- |
+| [FridPass](https://fridpass.com/) | An all-in-one app from Dubai for buying, selling, chatting and paying, on web, Android and iOS | Lead engineer with the Web Code Care team, across the whole product |
+| [SolveMeet](https://www.solvemeet.com/) | A platform for booking doctors, lawyers and other advisors for live video or audio sessions | Lead engineer with the Web Code Care team: backend, chat, calls, booking and admin panel |
+| [Dar Al Mehrab](https://daralmehrab.com/) | An Arabic and English travel site for Umrah packages, visas, hotels and transport | Lead engineer with the Web Code Care team: backend, booking, payments and most customer pages |
+| [Sufia Fashion House](https://sufiafashionhouse.com/) | An online clothing store with cart, orders, Stripe payments and an admin dashboard | Built end to end |
 
-  </td>
-    <td width="40%" align="center" valign="middle">
-      <img alt="Coding" width="100%" style="border-radius:20px;" src="https://raw.githubusercontent.com/dev-niloy/dev-niloy/main/assets/coding-rounded.svg" />
-      <br/><br/>
-      <a href="https://www.facebook.com/itsniloyroy"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>&nbsp;
-      <a href="https://www.linkedin.com/in/itsniloyroy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
-      <a href="https://x.com/itsniloyroy"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>&nbsp;
-      <a href="https://substack.com/@itsniloyroy"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" /></a>
-      <br/><br/>
-      <a href="mailto:niloyroy.digi.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
-      <a href="https://github.com/dev-niloy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-  </tr>
-</table>
+More on [my works page](https://www.niloyroy.me/myworks), and I write about React, Next.js, Node.js and databases on [my blog](https://www.niloyroy.me/blog).
 
-## ⚙️ 𝐓𝐡𝐢𝐧𝐠𝐬 𝐈 𝐂𝐨𝐝𝐞 𝐖𝐢𝐭𝐡
+## Tech stack
 
 <p align="center">
   <a href="#"><img width="10%" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" /></a>&nbsp;
@@ -100,39 +83,16 @@
   <a href="#"><img width="10%" src="https://cdn.simpleicons.org/ios/FFFFFF" alt="iOS" title="iOS" /></a>
 </p>
 
-## 📊 𝐌𝐲 𝐆𝐢𝐭𝐇𝐮𝐛 𝐒𝐭𝐚𝐭𝐬
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/dev-niloy">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=dev-niloy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&card_width=500" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/dev-niloy">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-niloy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=500" />
-      </a>
-    </td>
-  </tr>
-</table>
+## Activity
 
 <p align="center">
   <img width="98%" src="https://github-readme-streak-stats.herokuapp.com?user=dev-niloy&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
-## 🌌 𝟑𝐃 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐆𝐫𝐚𝐩𝐡
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/dev-niloy/dev-niloy/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3d contrib graph" />
 </p>
 
-## ✍️ 𝐑𝐚𝐧𝐝𝐨𝐦 𝐃𝐞𝐯 𝐐𝐮𝐨𝐭𝐞
-
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <i>⭐️ From <a href="https://github.com/dev-niloy">dev-niloy</a> — thanks for visiting!</i>
+  Based in Bangladesh, working remotely. Start a conversation on <a href="https://www.niloyroy.me/contact">niloyroy.me</a>.
 </p>
