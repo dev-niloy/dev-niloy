@@ -33,6 +33,17 @@
 
 More on [my works page](https://www.niloyroy.me/myworks), and I write about React, Next.js, Node.js and databases on [my blog](https://www.niloyroy.me/blog).
 
+## Experience
+
+| Role | Company | Dates |
+| --- | --- | --- |
+| Senior Full-Stack Developer | Web Code Care | Jul 2025 to Present |
+| Lead Engineer | FridPass (through Web Code Care) | Jun 2026 to Present |
+| Lead Engineer | SolveMeet (through Web Code Care) | Jul 2024 to Present |
+| Junior Full-Stack Developer | Web Code Care | Jul 2024 to Jun 2025 |
+| Trainee Programmer (React and Node.js) | Web Code Care | Apr 2024 to Jun 2024 (internship) |
+| Full-Stack Developer | Bangladeshi Software | Sep 2023 to Feb 2024 |
+
 ## Tech stack
 
 <p align="center">
